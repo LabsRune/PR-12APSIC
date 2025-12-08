@@ -51,7 +51,7 @@ const TerapiaParejaPage = () => {
           ¿En qué consiste la Terapia en Pareja?
         </h2>
         <div className="space-y-4 text-gray-600 text-lg leading-relaxed text-justify">
-<p>
+<p className="text-justify">
 
 La finalidad es lograr un espacio seguro y neutral para abordar temas complejos y, desde una nueva perspectiva, encontrar soluciones sanas y funcionales para la pareja.  Busca generar nuevos mecanismos para manejar sus diferencias y transformar patrones de comportamiento que generan conflicto.  Además, enfatiza la importancia de reconocer el valor y condiciones de igualdad dentro de la pareja, al tiempo que se entiende que, aunque compartan un proyecto de vida en común, cada individuo también tiene su propio proyecto de vida
   </p>

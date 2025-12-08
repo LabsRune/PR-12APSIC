@@ -51,7 +51,7 @@ const TerapiaFamiliarPage = () => {
           ¿En qué consiste la Terapia Familiar?
         </h2>
         <div className="space-y-4 text-gray-600 text-lg leading-relaxed text-justify">
-          <p>
+          <p className="text-justify">
             Durante las sesiones se identifican los patrones que generan conflicto como dificultades de comunicación, uso de sustancias, problemas de salud mental, procesos de duelo y los cambios propios del desarrollo biológico, como la adolescencia para así diseñar estrategias efectivas que favorezcan un ambiente familiar saludable y armonioso.
           </p>
           <p className="text-justify">
@@ -102,7 +102,7 @@ const TerapiaFamiliarPage = () => {
                 <i className="ri-group-line text-white text-xl"></i>
               </div>
               <h3 className="text-xl font-bold text-gray-800 mb-3">Participantes</h3>
-              <p className="text-gray-600">
+              <p className="text-gray-600 text-justify">
                 Pueden participar todos los miembros de la familia o grupos específicos 
                 según las necesidades. Se adapta a familias de cualquier tamaño y estructura.
               </p>
