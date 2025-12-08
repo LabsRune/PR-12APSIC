@@ -32,7 +32,7 @@ const CustomH3 = ({ children }: { children: ReactNode }) => (
 );
 
 const CustomP = ({ children }: { children: ReactNode }) => (
-  <p className="text-gray-700 leading-relaxed mb-6 text-lg">
+  <p className="text-gray-700 leading-relaxed mb-6 text-lg text-justify">
     {children}
   </p>
 );
