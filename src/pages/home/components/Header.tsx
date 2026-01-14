@@ -36,11 +36,12 @@ const Header = () => {
     navigate('/blog');
     setIsMenuOpen(false);
   };
-  const handleHomeClick = () => {
-    navigate('/');
-    setIsMenuOpen(false);
-  };
-  
+ const handleAboutClick = () => {
+  navigate('/');
+  setTimeout(() => {
+    scrollToSection('sobre-psicologa');
+  }, 100);
+};
   return (
     <header className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-lg z-50">
       <nav className="px-6 lg:px-12 py-4">
@@ -54,7 +55,7 @@ const Header = () => {
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
             <button 
-              onClick={() => handleHomeClick()}
+              onClick={handleAboutClick}
               className="text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer whitespace-nowrap"
             >
               Sobre Mí
@@ -117,7 +118,9 @@ const Header = () => {
           <div className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg">
             <div className="px-6 py-4 space-y-4">
               <button 
-                onClick={() => scrollToSection('sobre-mi')}
+                onClick={() => scrollToSection('sobre-mi')
+                  
+                }
                 className="block w-full text-left text-gray-700 hover:text-[#678E2A] font-medium transition-colors cursor-pointer"
               >
                 Sobre Mí
